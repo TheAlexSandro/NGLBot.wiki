@@ -1,4 +1,3 @@
-# Privacy Policy
 Di NGL Bot, dapat diakses dari <a href='https://t.me/NglAppBot'>@NglAppBot</a> di Telegram dan semua Bot lain yang terhubung dengannya, salah satu prioritas utama saya adalah privasi pengguna bot saya.
 
 Dokumen Kebijakan Privasi ini berisi jenis informasi yang dikumpulkan dan direkam oleh NGL Bot.

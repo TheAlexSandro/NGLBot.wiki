@@ -73,6 +73,13 @@ Anda berhak melaporkan seorang pengguna jika mereka mengirim pesan anonim kepada
 
 ⚠️ Jika Anda telah melaporkan pengguna tersebut kepada saya dan pengguna tersebut masih melakukan hal seperti diatas, maka Anda dapat meneruskan untuk melapor pada pihak berwajib setempat.
 
+## Privasi Pengguna
+Dalam kebijakan ini, juga mencantumkan hak privasi untuk pengguna bot saya. Dari catatan ini, Anda dapat melihat apa saja yang dapat saya lakukan:
+<ul>
+<li>Saya tidak dapat melihat aktifitas yang Anda lakukan di bot, seperti: mengirim pesan anonim, membuka pengaturan, memasang/mengganti profil.</li>
+<li>Saya dapat melihat siapa saja yang menekan start di bot dan siapa saja yang membuat akun. Ketika Anda menekan start atau membuat akun, maka informasi tentang Anda seperti: Nama, Username dan ID akan tersimpan ditabase, seperti halnya yang telah dijelaskan diatas.</li>
+</ul>
+
 ## Informasi Anak
   
 Bagian lain dari prioritas saya adalah menambahkan perlindungan untuk anak-anak saat menggunakan bot saya. saya mendorong orang tua dan wali untuk mengamati, berpartisipasi dalam, dan atau memantau dan memandu aktivitas online mereka.
@@ -89,4 +96,4 @@ Dengan menggunakan bot ini, Anda menyetujui kebijakan privasi saya.
 | Telegram: <a href='https://t.me/TheAlexSupportBot'>@TheAlexSupportBot</a>     |
 
 <br>
-<i>Kebijakan Privasi ini terakhir diperbarui pada: 04/07/22</i>
+<i>Kebijakan Privasi ini terakhir diperbarui pada: 07/07/22</i>

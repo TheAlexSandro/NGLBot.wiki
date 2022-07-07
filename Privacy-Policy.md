@@ -77,7 +77,7 @@ Anda berhak melaporkan seorang pengguna jika mereka mengirim pesan anonim kepada
 Dalam kebijakan ini, juga mencantumkan hak privasi untuk pengguna bot saya. Dari catatan ini, Anda dapat melihat apa saja yang dapat saya lakukan:
 <ul>
 <li>Saya tidak dapat melihat aktifitas yang Anda lakukan di bot, seperti: mengirim pesan anonim, membuka pengaturan, memasang/mengganti profil.</li>
-<li>Saya dapat melihat siapa saja yang menekan start di bot dan siapa saja yang membuat akun. Ketika Anda menekan start atau membuat akun, maka informasi tentang Anda seperti: Nama, Username dan ID akan tersimpan ditabase, seperti halnya yang telah dijelaskan diatas.</li>
+<li>Saya dapat melihat siapa saja yang menekan start di bot dan siapa saja yang membuat akun. Ketika Anda menekan start atau membuat akun, maka informasi tentang Anda seperti: Nama, Username dan ID akan tersimpan ditabase, seperti halnya yang telah dijelaskan <a href='https://github.com/TheAlexSandro/NGLBot/wiki/Privacy-Policy#informasi-yang-tercakup-dalam-kebijakan-privasi-ini'>diatas</a>.</li>
 </ul>
 
 ## Informasi Anak

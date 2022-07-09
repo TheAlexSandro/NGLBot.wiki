@@ -93,7 +93,7 @@ Dengan menggunakan bot ini, Anda menyetujui kebijakan privasi saya.
 | Hubungi saya                                                                  |
 | ------------------------------------------------------------------------------|
 | Email: <a href='mailto:sulit.bat.dahh@gmail.com'>sulit.bat.dahh@gmail.com</a> |
-| Telegram: <a href='https://t.me/NglAppBot?start=ngl_support'>Pendukung</a>     |
+| Telegram: <a href='https://t.me/NglAppBot?start=ngl_support'>Ngl Bot</a>     |
 
 <br>
 <i>Kebijakan Privasi ini terakhir diperbarui pada: 09/07/22</i>

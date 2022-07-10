@@ -7,7 +7,9 @@ Jika Anda memiliki pertanyaan tambahan atau memerlukan informasi lebih lanjut te
 Kebijakan Privasi ini hanya berlaku untuk aktivitas online saya dan berlaku untuk pengguna yang berhubungan dengan Bot Telegram saya sehubungan dengan informasi yang mereka dan dikumpulkan oleh NGL Bot. Kebijakan ini tidak berlaku untuk informasi apa pun yang dikumpulkan secara offline.
 
 ## Informasi yang Tercakup dalam Kebijakan Privasi Ini
+<blockquote>
 Pemberitahuan privasi ini, yang juga dapat disebut sebagai "kebijakan privasi" di bot saya, mencakup informasi pribadi, termasuk informasi apa pun yang saya kumpulkan, yang digunakan dari Anda, sebagaimana dijelaskan lebih lanjut di bawah ini.
+</blockquote>
 <ul>
 <li><b>Apa saja informasi yang saya kumpulkan?</b></li>
 </ul>

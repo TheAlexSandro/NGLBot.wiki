@@ -7,9 +7,7 @@ Jika Anda memiliki pertanyaan tambahan atau memerlukan informasi lebih lanjut te
 Kebijakan Privasi ini hanya berlaku untuk aktivitas online saya dan berlaku untuk pengguna yang berhubungan dengan Bot Telegram saya sehubungan dengan informasi yang mereka dan dikumpulkan oleh NGL Bot. Kebijakan ini tidak berlaku untuk informasi apa pun yang dikumpulkan secara offline.
 
 ## Informasi yang Tercakup dalam Kebijakan Privasi Ini
-<blockquote>
 Pemberitahuan privasi ini, yang juga dapat disebut sebagai "kebijakan privasi" di bot saya, mencakup informasi pribadi, termasuk informasi apa pun yang saya kumpulkan, yang digunakan dari Anda, sebagaimana dijelaskan lebih lanjut di bawah ini.
-</blockquote>
 <ul>
 <li><b>Apa saja informasi yang saya kumpulkan?</b></li>
 </ul>
@@ -73,7 +71,7 @@ Anda berhak melaporkan seorang pengguna jika mereka mengirim pesan anonim kepada
 </ul>
 <ul><ul><li>Seorang pengguna di bot saya, dilarang untuk melakukan pelecehan seksual termasuk pelecehan anak.</ul></ul></li>
 
-⚠️ Jika Anda telah melaporkan pengguna tersebut kepada saya dan pengguna tersebut masih melakukan hal seperti diatas, maka Anda dapat meneruskan untuk melapor pada pihak berwajib setempat.
+<blockquote>⚠️ Jika Anda telah melaporkan pengguna tersebut kepada saya dan pengguna tersebut masih melakukan hal seperti diatas, maka Anda dapat meneruskan untuk melapor pada pihak berwajib setempat.</blockquote>
 
 ## Privasi Pengguna
 Dalam kebijakan ini, juga mencantumkan hak privasi untuk pengguna bot saya. Dari catatan ini, Anda dapat melihat apa saja yang dapat saya lakukan:

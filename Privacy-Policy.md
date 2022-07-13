@@ -73,6 +73,14 @@ Anda berhak melaporkan seorang pengguna jika mereka mengirim pesan anonim kepada
 
 <blockquote>⚠️ Jika Anda telah melaporkan pengguna tersebut kepada saya dan pengguna tersebut masih melakukan hal seperti diatas, maka Anda dapat meneruskan untuk melapor pada pihak berwajib setempat.</blockquote>
 
+## Hal yang tidak boleh dilakukan di bot
+Dibawah ini adalah daftar hal-hal yang tidak boleh dilakukan di NGL Bot.
+<ul>
+<li>Melakukan vandalisme (perusakan)</li>
+<li>Melakukan spam</li>
+<li>Melakukan apapun yang berujung merusak bot</li>
+</ul>
+
 ## Privasi Pengguna
 Dalam kebijakan ini, juga mencantumkan hak privasi untuk pengguna bot saya. Dari catatan ini, Anda dapat melihat apa saja yang dapat saya lakukan:
 <ul>
@@ -93,7 +101,7 @@ Dengan menggunakan bot ini, Anda menyetujui kebijakan privasi saya.
 | Hubungi saya                                                                  |
 | ------------------------------------------------------------------------------|
 | Email: <a href='mailto:sulit.bat.dahh@gmail.com'>sulit.bat.dahh@gmail.com</a> |
-| Telegram: <a href='https://t.me/NglAppBot?start=ngl_support'>Ngl Bot</a>     |
+| Telegram: <a href='https://t.me/NglAppBot?start=ngl_support'>Ngl Bot</a>      |
 
 <br>
 <i>Kebijakan Privasi ini terakhir diperbarui pada: 13/07/22</i>

@@ -96,4 +96,4 @@ Dengan menggunakan bot ini, Anda menyetujui kebijakan privasi saya.
 | Telegram: <a href='https://t.me/NglAppBot?start=ngl_support'>Ngl Bot</a>     |
 
 <br>
-<i>Kebijakan Privasi ini terakhir diperbarui pada: 09/07/22</i>
+<i>Kebijakan Privasi ini terakhir diperbarui pada: 13/07/22</i>
